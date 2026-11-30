@@ -12,9 +12,9 @@
     "lucide-react": "^0.363.0",
     "date-fns": "^3.3.0"
   },
-   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build"
+  "scripts": {
+    "start": "node init && react-scripts start",
+    "build": "node init && react-scripts build"
   },
   "devDependencies": {
     "react-scripts": "5.0.1"
